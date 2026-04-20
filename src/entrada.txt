@@ -1,0 +1,9 @@
+a fila de prioridade organiza os elementos por frequencia
+cada caractere aparece um numero de vezes diferente
+a letra a aparece muitas vezes pois e uma letra comum
+e tambem e muito frequente em palavras da lingua portuguesa
+o algoritmo de huffman usa a frequencia para comprimir arquivos
+caracteres mais frequentes recebem codigos menores
+caracteres raros recebem codigos maiores
+isso torna a compressao eficiente
+majú
